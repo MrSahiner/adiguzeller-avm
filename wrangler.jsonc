@@ -1,0 +1,9 @@
+{
+  "name": "adiguzeller-avm",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "adiguzelleryozgat.com", "custom_domain": true },
+    { "pattern": "www.adiguzelleryozgat.com", "custom_domain": true }
+  ]
+}
